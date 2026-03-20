@@ -1,0 +1,27 @@
+<svg width="960" height="720" viewBox="0 0 960 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="960" height="720" rx="32" fill="#071127"/>
+  <circle cx="758" cy="116" r="96" fill="#FF5C66" fill-opacity="0.12"/>
+  <circle cx="182" cy="160" r="124" fill="#43C6FF" fill-opacity="0.12"/>
+  <rect x="64" y="512" width="832" height="92" rx="26" fill="#0B1A33"/>
+  <path d="M118 474H262L314 368H522L580 474H680C732 474 774 516 774 568V572H118V474Z" fill="#13305C"/>
+  <path d="M314 368H522L560 474H280L314 368Z" fill="#1B4A89"/>
+  <rect x="146" y="500" width="220" height="48" rx="18" fill="#FF5C66"/>
+  <path d="M176 524H336" stroke="white" stroke-width="12" stroke-linecap="round"/>
+  <path d="M508 500H642" stroke="#70D4FF" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="242" cy="576" r="52" fill="#0A1325"/>
+  <circle cx="242" cy="576" r="26" fill="#A7B9D7"/>
+  <circle cx="634" cy="576" r="52" fill="#0A1325"/>
+  <circle cx="634" cy="576" r="26" fill="#A7B9D7"/>
+  <path d="M700 448C700 378.412 756.412 322 826 322H842V572H700V448Z" fill="#102343"/>
+  <rect x="744" y="356" width="62" height="116" rx="18" fill="#70D4FF" fill-opacity="0.22"/>
+  <path d="M110 456H686" stroke="#70D4FF" stroke-width="10" stroke-linecap="round"/>
+  <path d="M158 306C186 230 248 196 302 196C358 196 408 222 434 274" stroke="#70D4FF" stroke-width="16" stroke-linecap="round"/>
+  <path d="M472 166H564V220H472V166Z" fill="#102343" stroke="#70D4FF" stroke-width="6"/>
+  <path d="M518 132V256" stroke="#70D4FF" stroke-width="12" stroke-linecap="round"/>
+  <path d="M468 198H568" stroke="#70D4FF" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="150" cy="280" r="28" fill="#FF5C66" fill-opacity="0.18"/>
+  <path d="M150 260C142 272 136 280 136 290C136 300.493 144.507 309 155 309C165.493 309 174 300.493 174 290C174 280 167 272 159 260C157.344 257.516 151.656 257.516 150 260Z" fill="#FF8E95"/>
+  <path d="M798 228C815.673 228 830 242.327 830 260C830 277.673 815.673 292 798 292C780.327 292 766 277.673 766 260C766 242.327 780.327 228 798 228Z" fill="#43C6FF" fill-opacity="0.18"/>
+  <path d="M798 238V282" stroke="#70D4FF" stroke-width="10" stroke-linecap="round"/>
+  <path d="M776 260H820" stroke="#70D4FF" stroke-width="10" stroke-linecap="round"/>
+</svg>

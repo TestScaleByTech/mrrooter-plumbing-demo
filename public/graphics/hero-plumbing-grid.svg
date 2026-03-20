@@ -1,0 +1,36 @@
+<svg width="960" height="640" viewBox="0 0 960 640" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="960" height="640" rx="32" fill="#071127"/>
+  <rect x="32" y="32" width="896" height="576" rx="24" fill="url(#paint0_linear)"/>
+  <rect x="84" y="86" width="276" height="186" rx="24" fill="#102343" stroke="#3BA0FF" stroke-opacity="0.28"/>
+  <rect x="390" y="86" width="486" height="86" rx="24" fill="#102343" stroke="#3BA0FF" stroke-opacity="0.2"/>
+  <rect x="390" y="196" width="234" height="172" rx="24" fill="#0B1A33" stroke="#FF6971" stroke-opacity="0.22"/>
+  <rect x="642" y="196" width="234" height="172" rx="24" fill="#0B1A33" stroke="#3BA0FF" stroke-opacity="0.2"/>
+  <rect x="84" y="300" width="276" height="240" rx="24" fill="#0B1A33" stroke="#3BA0FF" stroke-opacity="0.2"/>
+  <rect x="390" y="392" width="486" height="148" rx="24" fill="#102343" stroke="#3BA0FF" stroke-opacity="0.18"/>
+  <circle cx="134" cy="136" r="28" fill="#FF5C66" fill-opacity="0.25"/>
+  <path d="M134 118C126 130 120 138 120 148C120 158.493 128.507 167 139 167C149.493 167 158 158.493 158 148C158 138 151 130 143 118C141.344 115.516 135.656 115.516 134 118Z" fill="#FF8E95"/>
+  <path d="M172 169H272" stroke="#70D4FF" stroke-width="12" stroke-linecap="round"/>
+  <path d="M172 199H236" stroke="#70D4FF" stroke-width="12" stroke-linecap="round" stroke-opacity="0.6"/>
+  <path d="M424 129H620" stroke="#70D4FF" stroke-width="14" stroke-linecap="round"/>
+  <path d="M424 152H734" stroke="#70D4FF" stroke-width="14" stroke-linecap="round" stroke-opacity="0.45"/>
+  <path d="M724 238H794" stroke="#FF8E95" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="775" cy="286" r="44" fill="#43C6FF" fill-opacity="0.14" stroke="#70D4FF" stroke-width="6"/>
+  <path d="M775 253V320" stroke="#70D4FF" stroke-width="10" stroke-linecap="round"/>
+  <path d="M742 286H808" stroke="#70D4FF" stroke-width="10" stroke-linecap="round"/>
+  <path d="M438 239C461.833 239 481.167 258.333 481.167 282.167C481.167 306 461.833 325.333 438 325.333C414.167 325.333 394.833 306 394.833 282.167C394.833 258.333 414.167 239 438 239Z" fill="#FF5C66" fill-opacity="0.2"/>
+  <path d="M438 254C430.516 265.227 424 272.742 424 282.333C424 290.986 431.014 298 439.667 298C448.319 298 455.333 290.986 455.333 282.333C455.333 272.742 448.817 265.227 441.333 254C440.589 252.884 438.744 252.884 438 254Z" fill="#FF9398"/>
+  <path d="M118 354H320" stroke="#70D4FF" stroke-width="12" stroke-linecap="round"/>
+  <path d="M118 394H280" stroke="#70D4FF" stroke-width="12" stroke-linecap="round" stroke-opacity="0.55"/>
+  <path d="M118 434H240" stroke="#70D4FF" stroke-width="12" stroke-linecap="round" stroke-opacity="0.35"/>
+  <path d="M428 440H748" stroke="#70D4FF" stroke-width="14" stroke-linecap="round"/>
+  <path d="M428 480H825" stroke="#70D4FF" stroke-width="14" stroke-linecap="round" stroke-opacity="0.45"/>
+  <rect x="770" y="423" width="74" height="86" rx="18" fill="#FF5C66" fill-opacity="0.18" stroke="#FF8E95" stroke-width="4"/>
+  <path d="M800 444V488" stroke="#FF8E95" stroke-width="8" stroke-linecap="round"/>
+  <path d="M778 466H822" stroke="#FF8E95" stroke-width="8" stroke-linecap="round"/>
+  <defs>
+    <linearGradient id="paint0_linear" x1="480" y1="32" x2="480" y2="608" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B1A33"/>
+      <stop offset="1" stop-color="#08111F"/>
+    </linearGradient>
+  </defs>
+</svg>
