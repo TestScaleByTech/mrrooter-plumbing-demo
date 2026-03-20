@@ -1,0 +1,67 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 220 58% 10%;
+  --foreground: 210 40% 96%;
+  --card: 221 55% 13%;
+  --card-foreground: 210 40% 96%;
+  --primary: 198 96% 56%;
+  --primary-foreground: 210 40% 98%;
+  --secondary: 357 82% 60%;
+  --secondary-foreground: 210 40% 98%;
+  --accent: 218 39% 18%;
+  --accent-foreground: 210 40% 98%;
+  --muted: 220 33% 18%;
+  --muted-foreground: 214 20% 76%;
+  --border: 214 27% 24%;
+  --input: 214 27% 24%;
+  --ring: 198 96% 56%;
+  --radius: 1.5rem;
+}
+
+* {
+  @apply border-border;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-background text-foreground antialiased;
+  background-image:
+    radial-gradient(circle at top, rgba(41, 184, 255, 0.16), transparent 34%),
+    radial-gradient(circle at 85% 18%, rgba(255, 78, 86, 0.16), transparent 22%),
+    linear-gradient(180deg, #071127 0%, #09152c 45%, #08111f 100%);
+}
+
+a {
+  @apply outline-none;
+}
+
+.font-heading {
+  font-family: var(--font-archivo), sans-serif;
+}
+
+.font-body {
+  font-family: var(--font-space), sans-serif;
+}
+
+.grid-sheen {
+  background-size: 42px 42px;
+}
+
+.hero-panel {
+  background:
+    linear-gradient(135deg, rgba(7, 17, 39, 0.9), rgba(10, 30, 77, 0.78)),
+    linear-gradient(120deg, rgba(56, 189, 248, 0.18), transparent 45%),
+    linear-gradient(300deg, rgba(239, 68, 68, 0.16), transparent 28%);
+}
+
+.soft-panel {
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.06), rgba(255, 255, 255, 0.03)),
+    rgba(8, 17, 31, 0.76);
+}
